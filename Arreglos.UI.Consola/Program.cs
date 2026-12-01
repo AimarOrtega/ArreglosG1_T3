@@ -3,13 +3,13 @@
 Console.WriteLine("Operaciones de pila");
 
 //MiArreglo oMiArreglo = new MiArreglo(5);   //tamaño fisico
-MiArreglo oMiArreglo = new MiArreglo(50000);   //tamaño fisico
+MiArreglo oMiArreglo = new MiArreglo(10);   //tamaño fisico
 
 try
 {
 	Console.WriteLine("\nArreglo\n");
     var tiempo1 = DateTime.Now;
-	oMiArreglo.Llenar(1, 999999);
+	oMiArreglo.Llenar(1, 10);
     Console.WriteLine(oMiArreglo);
 	var tiempo2 = DateTime.Now;
 
